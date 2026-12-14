@@ -52,7 +52,7 @@
 
 \begin{document}
 \name{Lucas Persson}
-\tagline{Senior Backend-Heavy Fullstack Developer}
+\tagline{Senior Backend Developer \& Tech Lead}
 \photoR{2.6cm}{lucas-headshot-vimla}
 
 \personalinfo{%
@@ -74,20 +74,21 @@
 \cvevent{Senior Java/Kotlin Consultant}{Zero8.io}{October 2021 -- Present}{Stockholm}
 \begin{itemize}
   \item \textbf{UC / Enento Group}: Senior
-    backend engineer on credit- and business-information platforms.
-    Java, Kotlin, Spring Boot, Kafka, PostgreSQL, Kubernetes.
-    Contributing to AI / LLM initiatives within the product. Brought
-    in for architectural judgement rather than headcount --- trusted
-    with design decisions, build-vs-buy calls, and cross-cutting work;
-    the engineer colleagues turn to for a second opinion or to have
-    an unfamiliar part of the stack explained.
-  \item \textbf{PostNord}: Senior Java backend
-    engineer on logistics-platform services. Java, Kafka, PostgreSQL,
-    OpenShift. Contributed to architecture and integration decisions
-    alongside delivery.
+    backend engineer on the core data platform behind credit- and
+    business-information services. Java, Kotlin, Spring Boot, Python,
+    PostgreSQL, MongoDB, Elasticsearch, OpenShift. Introduced Kafka
+    from scratch, designed a resilient multi-layer data layer, and
+    built data lake ingestion with Spark on Databricks. Works on AI
+    enablement with multi-agent Claude Code workflows and MCP servers.
+    Supervised thesis students building on GCP. Trusted with design
+    decisions and build-vs-buy calls.
+  \item \textbf{PostNord}: Senior onshore Java consultant on
+    logistics-platform services, linking the business and a largely
+    offshore team. Java, Kafka, PostgreSQL, OpenShift. Contributed to
+    architecture and integration decisions.
   \item \textbf{ATG}: Mob-programmed a new high-performance,
     event-driven microservice backend for International Betting and
-    HarryBoy. Spring Boot, Kotlin, Oracle, Solace, OpenShift. Helped
+    HarryBoy. Spring Boot, Kotlin, Oracle, Solace, OpenShift, GCP. Helped
     shape event topology, service boundaries, and integration
     patterns for live race-day betting throughput.
 \end{itemize}
@@ -97,8 +98,8 @@
 \begin{itemize}
   \item Hi3G: mob-programmed a new microservice sales backend in
     Spring Boot, Java, and Kubernetes. DevOps responsibilities across
-    Rancher, Jenkins, Istio, and proxy configuration --- bridging dev
-    and ops rather than throwing things over the wall.
+    Rancher, Jenkins, Istio, and proxy configuration, bridging dev
+    and ops.
 \end{itemize}
 \divider
 
@@ -140,31 +141,20 @@
 
 \cvsection{Strengths}
 
-\cvtag{Architecture \& design}
-\cvtag{Build-vs-buy judgement}
-\cvtag{Mob / ensemble programming}
-\cvtag{TDD}
-\cvtag{Mentoring \& explaining}
-\cvtag{Polyglot}
-\cvtag{Pragmatic}
+% One tag row per line, ended with \\, so no row runs past the column.
+\cvtag{Architecture \& design} \cvtag{Pragmatic}\\
+\cvtag{Build-vs-buy judgement} \cvtag{Polyglot}\\
+\cvtag{Mob / ensemble programming}\\
+\cvtag{Mentoring \& explaining} \cvtag{TDD}
 
 \cvsection{Core Stack}
 
-\cvtag{Spring Boot}
-\cvtag{Quarkus}
-\cvtag{Kafka}
-\cvtag{Solace}
-\cvtag{PostgreSQL}
-\cvtag{Oracle}
-\cvtag{Kubernetes}
-\cvtag{OpenShift}
-\cvtag{Docker}
-\cvtag{AWS}
-\cvtag{Azure}
-\cvtag{gRPC}
-\cvtag{OpenAPI}
-\cvtag{CI / CD}
-\cvtag{Splunk}
+\cvtag{Spring Boot} \cvtag{Quarkus} \cvtag{Kafka}\\
+\cvtag{Solace} \cvtag{PostgreSQL} \cvtag{Oracle}\\
+\cvtag{MongoDB} \cvtag{Databricks} \cvtag{Spark}\\
+\cvtag{Kubernetes} \cvtag{OpenShift} \cvtag{Docker}\\
+\cvtag{AWS} \cvtag{GCP} \cvtag{Azure} \cvtag{gRPC}\\
+\cvtag{OpenAPI} \cvtag{CI / CD} \cvtag{Splunk}
 
 \cvsection{Languages}
 
@@ -175,8 +165,17 @@
 \cvskill{C\#}{4}
 \smallskip
 
-\textit{Also worked with:} \cvtag{SQL} \cvtag{Bash} \cvtag{Go} \cvtag{Ruby} \cvtag{Elixir} \cvtag{PHP} \cvtag{Scala} \cvtag{Swift} \cvtag{C/C++} \cvtag{JavaScript} \cvtag{Kafka} \cvtag{NoSQL} \cvtag{AI/LLM}
-\cvtag{K8s/OCP/K3s}
+\textit{Also worked with:} \cvtag{SQL} \cvtag{Bash} \cvtag{Go}\\
+\cvtag{Rust} \cvtag{Ruby} \cvtag{Elixir} \cvtag{PHP}\\
+\cvtag{Scala} \cvtag{Swift} \cvtag{C/C++} \cvtag{NoSQL}\\
+\cvtag{JavaScript} \cvtag{K3s} \cvtag{AI/LLM}
+
+\cvsection{Open Source}
+
+{\small Sub-1-bit LLM tooling for llama.cpp. PRs to Kiri, Tailscale,
+Vert.x Web and InfiniTime. Side project: Swift and Kotlin
+Multiplatform app on Cloudflare.\par}
+
 \cvsection{Education}
 
 \cvevent{B.Sc.\ in Software Engineering}{KTH STH}{paused -- 2012}{}
